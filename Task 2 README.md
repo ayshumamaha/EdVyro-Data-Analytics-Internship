@@ -45,19 +45,28 @@ The project uses:
 
 ### Churn Rate
 
-\[
-Churn\ Rate=\frac{Churned\ Customers}{Total\ Customers}\times100
-\]
+$$
+\text{Churn Rate} =
+\frac{\text{Churned Customers}}{\text{Total Customers}}
+\times 100
+$$
 
 ### Retention Rate
 
-\[
-Retention\ Rate=\frac{Retained\ Customers}{Total\ Customers}\times100
-\]
+$$
+\text{Retention Rate} =
+\frac{\text{Retained Customers}}{\text{Total Customers}}
+\times 100
+$$
 
 ### Revenue at Risk
 
-The sum of monthly charges associated with the relevant churned customer records.
+Revenue at risk is calculated as:
+
+$$
+\text{Revenue at Risk} =
+\sum \text{Monthly Charges of Churned Customers}
+$$
 
 ### Customer Tenure
 
